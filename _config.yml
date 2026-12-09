@@ -39,7 +39,7 @@ bing_verify:
 # For external links add external: true
 links:
   - title: About
-    url: /about/
+    url: /
   - title: Projects
     url: /projects/
 
