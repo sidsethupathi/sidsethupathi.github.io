@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /about/
+permalink: /
 title: About me
 tags: [about, Sid Sethupathi, website, uiuc]
 modified: 6-24-2019
